@@ -4,7 +4,7 @@
 
 - [Software isn't limited by our senses, only by our imagination](https://www.exponentiallydigital.com/monash-university/).
 
-- AI can be like [Sauron](https://en.wikipedia.org/wiki/Sauron), "[the great deceiver](https://www.youtube.com/watch?v=eG7LbjrQq4o)": AI-assisted coding still needs the human element to decide scope, maintain direction, and ensure ongoing goal alignment. Think of it like the captain of a ship and the ship's engine. Neither works without the other.
+- AI can be like [Sauron](https://en.wikipedia.org/wiki/Sauron), "[the great deceiver](https://www.youtube.com/watch?v=eG7LbjrQq4o)": AI-assisted coding still needs the human element to decide scope, maintain direction, and ensure ongoing goal alignment. Think of it like the captain of a ship and the ship's engine; neither works without the other.
 
 - [Nothing is hard unless you think it so](https://www.exponentiallydigital.com/everything-is-difficult-if-you-think-of-it-that-way/).
 
